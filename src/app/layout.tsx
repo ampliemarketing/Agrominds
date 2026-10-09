@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Newsreader, Public_Sans } from "next/font/google";
 import { AnalyticsScripts } from "@/components/AnalyticsScripts";
 import { FirebaseAnalytics } from "@/components/FirebaseAnalytics";
+import { WhatsAppButton } from "@/components/ui/WhatsAppButton";
 import "./globals.css";
 
 const newsreader = Newsreader({
@@ -45,6 +46,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body className="font-sans">
         <AnalyticsScripts />
         <FirebaseAnalytics />
+        <WhatsAppButton />
         {children}
       </body>
     </html>
