@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Doenças da Soja: Estratégias de Manejo e Eficiência dos Fungicidas | AgroMinds Educação</title>
+  <meta name="description" content="Aulão ao vivo e prático com especialistas sobre o controle de doenças na cultura da soja. 17 de novembro, das 19h às 22h, pelo Google Meet.">
+  <meta name="theme-color" content="#0A110D">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Doenças da Soja: Estratégias de Manejo e Eficiência dos Fungicidas | AgroMinds Educação">
+  <meta property="og:description" content="Uma noite prática para trocar experiências reais sobre o controle de doenças da soja nesta safra. 17 de novembro, ao vivo pelo Google Meet.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body class="bg-agro-bgDark text-slate-200 font-sans antialiased selection:bg-agro-orange selection:text-white">
+
+  <!-- AVISO SUPERIOR -->
+  <div class="bg-agro-forest text-white text-xs sm:text-sm py-2 px-4 text-center">
+    <strong>Black AgroMinds:</strong> lote promocional com <strong>R$ 50 de desconto</strong> até o início da aula.
+  </div>
+
+  <!-- CABEÇALHO -->
+  <header class="sticky top-0 z-40 bg-agro-bgDark/90 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-3">
+      <a href="#hero" class="flex items-center gap-3" aria-label="AgroMinds Educação, voltar ao início">
+        <span class="w-10 h-10 rounded-xl bg-white flex items-center justify-center shrink-0">
+          <img src="assets/logo-a.png" alt="" width="32" height="32" class="w-8 h-8 object-contain">
+        </span>
+        <span class="flex flex-col">
+          <span class="font-display font-extrabold text-lg sm:text-xl tracking-tight leading-none">
+            <span class="text-white">AGRO</span><span class="text-agro-orange">MINDS</span>
+          </span>
+          <span class="text-[10px] font-semibold tracking-[0.25em] text-slate-400 uppercase mt-0.5">Educação</span>
+        </span>
+      </a>
+
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-medium text-slate-300" aria-label="Seções da página">
+        <a href="#sobre" class="hover:text-white transition-colors">A aula</a>
+        <a href="#conteudo" class="hover:text-white transition-colors">O que você vai ver</a>
+        <a href="#especialistas" class="hover:text-white transition-colors">Quem vai estar lá</a>
+        <a href="#oferta" class="hover:text-white transition-colors">Valor</a>
+        <a href="#faq" class="hover:text-white transition-colors">Dúvidas</a>
+      </nav>
+
+      <a href="https://chk.eduzz.com/8WPNKNEE0P" target="_blank" rel="noopener" class="bg-agro-orange hover:bg-agro-orangeHover text-white font-bold text-sm px-4 sm:px-5 py-2.5 rounded-lg transition-colors whitespace-nowrap">
+        Garantir vaga
+      </a>
+    </div>
+  </header>
+
+  <main>
+    <!-- 1. CAPA -->
+    <section id="hero" class="relative isolate overflow-hidden scroll-mt-24 bg-gradient-to-br from-agro-brand via-agro-forestDark to-agro-bgDark">
+      <!-- Foto de fundo. Para trocar: salve em assets/ e aponte src/srcset para o arquivo. -->
+      <img
+        src="https://images.unsplash.com/photo-1562702100-a38e4a6e79b3?fm=jpg&q=70&w=1920&auto=format&fit=crop"
+        srcset="https://images.unsplash.com/photo-1562702100-a38e4a6e79b3?fm=jpg&q=65&w=900&auto=format&fit=crop 900w,
+                https://images.unsplash.com/photo-1562702100-a38e4a6e79b3?fm=jpg&q=70&w=1920&auto=format&fit=crop 1920w"
+        sizes="100vw"
+        alt=""
+        fetchpriority="high"
+        class="absolute inset-0 -z-20 h-full w-full object-cover scale-105 blur-[3px]"
+      >
+      <div class="hero-overlay absolute inset-0 -z-10"></div>
+
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-8 sm:pt-16 lg:pt-20 pb-14 lg:pb-24 grid lg:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] gap-x-14 gap-y-6">
+
+        <div class="lg:self-end">
+          <p class="text-sm font-semibold text-emerald-300 mb-3">Aulão ao vivo | AgroMinds Educação</p>
+          <h1 class="font-display font-extrabold text-white tracking-tight text-balance">
+            <span class="block text-4xl sm:text-5xl xl:text-6xl leading-[1.06] mb-3">Doenças da Soja:</span>
+            <span class="block text-2xl sm:text-3xl xl:text-4xl leading-tight">Estratégias de Manejo e Eficiência dos Fungicidas</span>
+          </h1>
+        </div>
+
+        <div class="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
+          <!-- VÍDEO DE APRESENTAÇÃO: toca videos/apresentacao.mp4. Se o arquivo não existir, usa o player do Drive (ver script no fim). -->
+          <div class="relative aspect-video rounded-2xl overflow-hidden bg-black ring-1 ring-white/20 shadow-2xl shadow-black/60">
+            <video
+              id="video-aula"
+              class="absolute inset-0 h-full w-full object-cover"
+              src="videos/apresentacao.mp4#t=0.1"
+              title="Vídeo de apresentação do aulão com Anderson Rossato"
+              controls
+              playsinline
+              preload="metadata"
+            ></video>
+          </div>
+          <p class="mt-3 text-sm text-slate-300">
+            Anderson Rossato explica por que montamos este aulão e o que você leva para a lavoura no dia seguinte.
+          </p>
+        </div>
+
+        <div class="lg:self-start">
+          <p class="text-lg sm:text-xl text-slate-200 leading-relaxed mb-7 max-w-xl">
+            Uma noite prática, sem enrolação, para trocar experiências reais sobre o que funciona e o que é desperdício no controle de doenças da soja nesta safra.
+          </p>
+
+          <dl class="flex flex-wrap gap-x-8 gap-y-3 mb-8 border-l-4 border-agro-orange pl-4">
+            <div>
+              <dt class="text-sm text-slate-300">Quando</dt>
+              <dd class="text-lg font-bold text-white whitespace-nowrap">Terça, 17 de novembro</dd>
+            </div>
+            <div>
+              <dt class="text-sm text-slate-300">Horário</dt>
+              <dd class="text-lg font-bold text-white whitespace-nowrap">19h às 22h</dd>
+            </div>
+            <div>
+              <dt class="text-sm text-slate-300">Ao vivo no</dt>
+              <dd class="text-lg font-bold text-white whitespace-nowrap">Google Meet</dd>
+            </div>
+          </dl>
+
+          <a href="https://chk.eduzz.com/8WPNKNEE0P" target="_blank" rel="noopener" class="flex lg:inline-flex justify-center bg-agro-orange hover:bg-agro-orangeHover text-white font-extrabold text-lg py-4 px-8 rounded-xl shadow-xl shadow-black/30 transition-colors">
+            Quero participar por R$ 89,90
+          </a>
+          <p class="mt-4 text-lg font-bold text-amber-300">Aula gravada: assista quantas vezes quiser por 30 dias.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DESTAQUE: AULA GRAVADA -->
+    <section aria-labelledby="gravacao-titulo" class="bg-agro-orange text-agro-forestDark">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10 flex flex-col md:flex-row md:items-center gap-5 md:gap-8">
+        <span class="w-16 h-16 rounded-full bg-agro-forestDark text-white flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-8 h-8 ml-1 fill-current" viewBox="0 0 24 24"><path d="M8 5v14l11-7z"/></svg>
+        </span>
+        <div>
+          <h2 id="gravacao-titulo" class="font-display font-extrabold text-2xl sm:text-3xl lg:text-4xl leading-tight mb-2 text-balance">A aula será gravada: assista quantas vezes quiser por 30 dias</h2>
+          <p class="text-base sm:text-lg font-medium leading-relaxed max-w-3xl">Depois da transmissão ao vivo, a gravação completa fica liberada para os alunos durante 30 dias, para rever o conteúdo sempre que precisar.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. POR QUE PARTICIPAR -->
+    <section id="sobre" class="bg-agro-paper text-agro-ink py-16 sm:py-24 scroll-mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 grid lg:grid-cols-2 gap-10 lg:gap-16">
+        <div>
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl leading-tight mb-6 text-balance">
+            A safra não perdoa erro de manejo: você tem certeza de quando e como vai entrar com o fungicida?
+          </h2>
+          <div class="text-lg leading-relaxed space-y-4 text-agro-inkSoft">
+            <p>Todo mundo sabe que defensivo está caro e que errar a primeira aplicação ou errar o intervalo de chuva custa sacas e sacas de soja no final da colheita.</p>
+            <p>Nesta aula ao vivo, sentamos juntos para conversar sobre a realidade da porteira para dentro: o que passar, quando entrar e como não jogar dinheiro fora com produto posicionado fora de hora.</p>
+            <p class="font-semibold text-agro-brand">Uma noite de conversa honesta para você tirar suas dúvidas direto com quem vive o campo.</p>
+          </div>
+        </div>
+
+        <ul class="divide-y divide-agro-ink/15 self-center">
+          <li class="py-6 first:pt-0">
+            <h3 class="font-display font-bold text-xl mb-2">Acertar o momento exato de entrar</h3>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Saber ler o ponto exato da lavoura antes que o baixeiro amarele e a ferrugem ou a mancha subam.</p>
+          </li>
+          <li class="py-6">
+            <h3 class="font-display font-bold text-xl mb-2">Não rasgar dinheiro com produto errado</h3>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Escolher o ativo certo para cada fase da planta, sem cair em modismos ou promessas furadas.</p>
+          </li>
+          <li class="py-6 last:pb-0">
+            <h3 class="font-display font-bold text-xl mb-2">Tirar suas dúvidas ao vivo</h3>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Perguntar direto para os especialistas sobre a realidade e os apertos da sua região.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 3. CONTEÚDO -->
+    <section id="conteudo" class="bg-agro-forest text-white py-16 sm:py-24 scroll-mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl mb-3">O que vamos abordar durante o aulão</h2>
+          <p class="text-lg text-emerald-100">Tudo explicado de forma simples, mostrando o que fazer no dia a dia da fazenda.</p>
+        </div>
+
+        <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-x-10 gap-y-10">
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">Como montar a estratégia de aplicação</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">Da primeira entrada até o fechamento de rua, planejando sem dor de cabeça.</p>
+          </div>
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">As doenças que mais tiram o sono na safra</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">Ferrugem, mancha-alvo, antracnose e cercospora explicadas sem complicação.</p>
+          </div>
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">O momento certo de puxar o gatilho</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">O que fazer quando a chuva aperta, o intervalo estica e o trator não entra.</p>
+          </div>
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">Olhando a lavoura de perto</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">Como achar os primeiros sinais no baixeiro e não confundir com queima de sol.</p>
+          </div>
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">Erros clássicos que vimos na prática</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">O que muita gente faz achando que tá acertando, mas só tá aumentando o custo.</p>
+          </div>
+          <div class="border-t-2 border-agro-orange pt-5">
+            <h3 class="font-display font-bold text-xl mb-2">Roda de perguntas aberta</h3>
+            <p class="text-base text-emerald-50/90 leading-relaxed">Espaço livre para você mandar a realidade da sua fazenda e a gente responder na hora.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ESPECIALISTAS: fotos em assets/especialistas/ (proporção 4:5) -->
+    <section id="especialistas" class="bg-agro-paper text-agro-ink py-16 sm:py-24 scroll-mt-20">
+      <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-2xl mb-12">
+          <h2 class="font-display font-extrabold text-3xl sm:text-4xl mb-3">Quatro profissionais reunidos para conversar com você</h2>
+          <p class="text-lg text-agro-inkSoft">Gente que vive o campo na prática e traz a experiência real das lavouras.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 sm:gap-6">
+
+          <article>
+            <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-agro-forest mb-4">
+              <img src="assets/especialistas/anderson-rossato.jpg" alt="Anderson Rossato" width="720" height="900" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-top">
+            </div>
+            <h3 class="font-display font-extrabold text-xl">Anderson Rossato</h3>
+            <p class="text-sm font-semibold text-agro-orangeText mb-2">Apresentação e condução</p>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Engenheiro agrônomo com 13 anos de experiência, comunicador e influenciador do agro, com forte atuação em Roraima. Une campo, mercado e comunicação para fortalecer o agronegócio na região Norte.</p>
+          </article>
+
+          <article>
+            <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-agro-forest mb-4">
+              <img src="assets/especialistas/rodrigo-rossato.jpg" alt="Rodrigo Rossato" width="720" height="900" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-top">
+            </div>
+            <h3 class="font-display font-extrabold text-xl">Rodrigo Rossato</h3>
+            <p class="text-sm font-semibold text-agro-orangeText mb-2">Diretor Técnico da AgroPrecision</p>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Engenheiro agrônomo, mestre em Ciência do Solo pela UFSM e especialista em agricultura de precisão. São 20 anos na área de fertilidade do solo, atuando no Rio Grande do Sul.</p>
+          </article>
+
+          <article>
+            <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-agro-forest mb-4">
+              <img src="assets/especialistas/fabricio-andrade.jpg" alt="Fabricio Andrade" width="720" height="900" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-top">
+            </div>
+            <h3 class="font-display font-extrabold text-xl">Fabricio Andrade</h3>
+            <p class="text-sm font-semibold text-agro-orangeText mb-2">Diretor da Agro7 Rural</p>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Engenheiro agrônomo com 20 anos na área, consultor e produtor rural em Minas Gerais. Atua com gestão de propriedades, grandes culturas e produção de grãos, com destaque para milho.</p>
+          </article>
+
+          <article>
+            <div class="relative aspect-[4/5] rounded-xl overflow-hidden bg-agro-forest mb-4">
+              <img src="assets/especialistas/ricardo-brustolin.jpg" alt="Ricardo Brustolin" width="720" height="900" loading="lazy" class="absolute inset-0 h-full w-full object-cover object-top">
+            </div>
+            <h3 class="font-display font-extrabold text-xl">Ricardo Brustolin</h3>
+            <p class="text-sm font-semibold text-agro-orangeText mb-2">Fitopatologista convidado</p>
+            <p class="text-base text-agro-inkSoft leading-relaxed">Fitopatologista, pesquisador e consultor, especialista em mofo-branco e outras doenças. Produz conteúdo para produtores e técnicos.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. OFERTA -->
+    <section id="oferta" class="relative isolate overflow-hidden py-16 sm:py-24 scroll-mt-20 bg-gradient-to-br from-agro-brand via-agro-forestDark to-agro-bgDark">
+      <img
+        src="https://images.unsplash.com/photo-1562702100-a38e4a6e79b3?fm=jpg&q=65&w=1600&auto=format&fit=crop"
+        alt=""
+        loading="lazy"
+        class="absolute inset-0 -z-20 h-full w-full object-cover scale-105 blur-[6px]"
+      >
+      <div class="absolute inset-0 -z-10 bg-agro-bgDark/80"></div>
+
+      <div class="max-w-xl mx-auto px-4 sm:px-6">
+        <div class="bg-agro-bgCard/95 border-2 border-agro-gold/60 rounded-2xl p-6 sm:p-9 text-center shadow-2xl shadow-black/50">
+          <h2 class="font-display font-extrabold text-2xl sm:text-3xl text-white mb-5">Black AgroMinds: oferta de novembro</h2>
+
+          <p class="text-slate-300 text-lg">De <s class="decoration-red-500">R$ 139,90</s> por</p>
+          <p class="font-display font-extrabold text-emerald-400 leading-none my-2">
+            <span class="text-2xl align-top">R$</span>
+            <span class="text-6xl sm:text-7xl tracking-tight">89,90</span>
+          </p>
+          <p class="text-emerald-300 font-semibold mb-6">Economia de R$ 50,00 no lote promocional</p>
+
+          <div class="bg-agro-orange text-agro-forestDark rounded-xl p-4 sm:p-5 mb-6 text-left"><p class="font-display font-extrabold text-lg sm:text-xl leading-snug mb-1">Aula gravada, liberada por 30 dias</p><p class="text-base font-medium leading-relaxed">A aula será gravada e a gravação completa fica disponível para os alunos durante 30 dias. Nesse período, você assiste quantas vezes quiser para revisar os conteúdos e aproveitar os ensinamentos dos nossos especialistas.</p></div>
+
+          <div id="countdown" class="border-y border-white/10 py-5 mb-6">
+            <p class="text-sm text-slate-200 mb-3">
+              Válido até o início da aula, ou até preencher os lugares da sala. Faltam:
+            </p>
+            <div class="grid grid-cols-4 gap-2 max-w-sm mx-auto tabular-nums" role="timer" aria-live="off">
+              <div><span id="cd-days" class="block font-display font-extrabold text-3xl sm:text-4xl text-amber-400">--</span><span class="text-xs text-slate-400">dias</span></div>
+              <div><span id="cd-hours" class="block font-display font-extrabold text-3xl sm:text-4xl text-amber-400">--</span><span class="text-xs text-slate-400">horas</span></div>
+              <div><span id="cd-minutes" class="block font-display font-extrabold text-3xl sm:text-4xl text-amber-400">--</span><span class="text-xs text-slate-400">minutos</span></div>
+              <div><span id="cd-seconds" class="block font-display font-extrabold text-3xl sm:text-4xl text-amber-400">--</span><span class="text-xs text-slate-400">segundos</span></div>
+            </div>
+          </div>
+
+          <a href="https://chk.eduzz.com/8WPNKNEE0P" target="_blank" rel="noopener" class="flex justify-center bg-agro-orange hover:bg-agro-orangeHover text-white font-extrabold text-lg sm:text-xl py-4 sm:py-5 px-6 rounded-xl shadow-xl shadow-black/30 transition-colors">
+            Quero participar por R$ 89,90
+          </a>
+
+          <ul class="mt-5 flex flex-wrap justify-center gap-x-5 gap-y-1 text-sm text-slate-300">
+            <li>Checkout seguro Eduzz</li>
+            <li>Google Meet ao vivo</li>
+                        <li>Instruções logo após a inscrição</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. PERGUNTAS FREQUENTES -->
+    <section id="faq" class="bg-agro-paper text-agro-ink py-16 sm:py-24 scroll-mt-20">
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl mb-8">Perguntas frequentes</h2>
+
+        <div class="divide-y divide-agro-ink/15 border-y border-agro-ink/15">
+          <details class="group py-5" open>
+            <summary class="font-display font-bold text-lg cursor-pointer flex justify-between gap-4">A aula é presencial ou pela internet?</summary>
+            <p class="mt-2 text-base text-agro-inkSoft leading-relaxed">É 100% online pelo Google Meet. Você assiste no celular, computador ou tablet de onde estiver.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="font-display font-bold text-lg cursor-pointer flex justify-between gap-4">Como eu recebo o link para entrar na sala?</summary>
+            <p class="mt-2 text-base text-agro-inkSoft leading-relaxed">Assim que confirmar a inscrição pela Eduzz, o link e as instruções chegam no seu e-mail e no WhatsApp cadastrado.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="font-display font-bold text-lg cursor-pointer flex justify-between gap-4">A aula será gravada?</summary>
+            <p class="mt-2 text-base text-agro-inkSoft leading-relaxed">Sim. A aula será gravada e a gravação completa fica disponível para os alunos durante 30 dias. Nesse período, você assiste quantas vezes quiser para revisar os conteúdos e aproveitar os ensinamentos dos nossos especialistas.</p>
+          </details>
+          <details class="group py-5">
+            <summary class="font-display font-bold text-lg cursor-pointer flex justify-between gap-4">Qual é o valor promocional da Black AgroMinds?</summary>
+            <p class="mt-2 text-base text-agro-inkSoft leading-relaxed">O valor normal é R$ 139,90. No lote especial de Black Friday, sai por R$ 89,90.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-agro-bgDark py-10 text-sm text-slate-400">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-center sm:text-left">
+      <div>
+        <p class="font-display font-extrabold text-lg text-white">AGRO<span class="text-agro-orange">MINDS</span> Educação</p>
+        <p>Conectando conhecimento prático para quem vive o agro.</p>
+      </div>
+      <p>© 2026 AgroMinds Educação. Todos os direitos reservados.</p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP: só aparece depois de preencher WHATSAPP no script abaixo -->
+  <a id="whatsapp" hidden target="_blank" rel="noopener" class="fixed bottom-5 right-5 z-40 bg-[#25D366] hover:bg-[#20ba59] text-white p-3.5 rounded-full shadow-2xl items-center gap-2 transition-colors" aria-label="Tirar dúvidas pelo WhatsApp">
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824zm-3.423-14.416c-6.627 0-12 5.373-12 12 0 2.115.548 4.105 1.509 5.836l-1.609 5.877 6.016-1.577c1.669.914 3.58 1.436 5.612 1.436 6.627 0 12-5.373 12-12 0-6.627-5.373-12-12-12z"/>
+    </svg>
+    <span class="hidden sm:inline text-sm font-bold pr-1">Dúvidas? Fale conosco</span>
+  </a>
+
+  <script>
+    // ===== AJUSTES =====
+    const OFERTA_FIM = '2026-11-17T19:00:00-03:00'; // fim do lote promocional
+    const WHATSAPP = '559584285119'; // só números, com 55 e DDD
+    // ===================
+
+    if (WHATSAPP) {
+      const wa = document.getElementById('whatsapp');
+      const msg = 'Olá! Gostaria de tirar dúvidas sobre o aulão Doenças da Soja.';
+      wa.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
+      wa.hidden = false;
+      wa.classList.add('flex');
+    }
+
+    // Sem o MP4 na pasta videos/, volta para o player do Drive
+    const video = document.getElementById('video-aula');
+    function usarDrive() {
+      const f = document.createElement('iframe');
+      f.className = video.className;
+      f.title = video.title;
+      f.allow = 'autoplay; fullscreen';
+      f.allowFullscreen = true;
+      f.src = 'https://drive.google.com/file/d/1BvmeO3dGnDmuFn9dSdLSKlEBjDMxFc7V/preview';
+      video.replaceWith(f);
+    }
+    if (video.error) usarDrive(); else video.addEventListener('error', usarDrive, { once: true });
+
+    const fim = new Date(OFERTA_FIM).getTime();
+    const pad = (n) => String(n).padStart(2, '0');
+    const set = (id, v) => { document.getElementById(id).textContent = pad(v); };
+
+    function tick() {
+      const diff = fim - Date.now();
+      if (diff <= 0) {
+        document.getElementById('countdown').hidden = true;
+        clearInterval(timer);
+        return;
+      }
+      const s = Math.floor(diff / 1000);
+      set('cd-days', Math.floor(s / 86400));
+      set('cd-hours', Math.floor(s / 3600) % 24);
+      set('cd-minutes', Math.floor(s / 60) % 60);
+      set('cd-seconds', s % 60);
+    }
+    const timer = setInterval(tick, 1000);
+    tick();
+  </script>
+</body>
+</html>
