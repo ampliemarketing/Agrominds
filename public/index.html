@@ -13,7 +13,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preconnect" href="https://images.unsplash.com">
-  <link rel="stylesheet" href="assets/site.css">
+  <link rel="stylesheet" href="assets/site.css?v=3">
 </head>
 <body class="bg-agro-bgDark text-slate-200 font-sans antialiased selection:bg-agro-orange selection:text-white">
 
@@ -77,8 +77,10 @@
         </div>
 
         <div class="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
-          <!-- VÍDEO DE APRESENTAÇÃO: reprodutor próprio da plataforma AgroMinds -->
-          <div id="agro-player" class="agro-player" role="region" aria-label="Reprodutor de vídeo AgroMinds">
+          <!-- VÍDEO DE APRESENTAÇÃO: reprodutor próprio da plataforma AgroMinds.
+               O IMG_7982.MP4 é vertical (1080x1920) com a imagem 16:9 no meio e barras pretas no arquivo;
+               "is-letterboxed" mostra só a faixa do meio, inclusive em tela cheia. -->
+          <div id="agro-player" class="agro-player is-landscape is-letterboxed" role="region" aria-label="Reprodutor de vídeo AgroMinds">
             <video
               id="video-aula"
               class="agro-player__video"
