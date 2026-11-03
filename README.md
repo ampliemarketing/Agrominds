@@ -13,7 +13,7 @@ public/
     especialistas/      # fotos dos especialistas (proporção 4:5)
     logo-a.png, favicon.svg
   videos/
-    apresentacao.mp4    # vídeo de apresentação (opcional; sem ele, usa o player do Google Drive)
+    IMG_7982.MP4        # vídeo de apresentação reproduzido no player próprio da plataforma
 ```
 
 ## Ajustes rápidos

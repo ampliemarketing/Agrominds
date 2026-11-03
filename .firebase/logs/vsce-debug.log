@@ -1,0 +1,36 @@
+[debug] [2026-11-03T01:25:02.927Z] [Firebase Plugin] Activating Firebase extension.
+[debug] [2026-11-03T01:25:10.488Z] [Firebase Plugin] requireAuthWrapper
+[debug] [2026-11-03T01:25:10.497Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2026-11-03T01:25:10.497Z] > authorizing via signed-in user (ampliemarketing.mkt@gmail.com)
+[debug] [2026-11-03T01:25:10.500Z] Checked if tokens are valid: false, expires at: 1791572544539
+[debug] [2026-11-03T01:25:10.500Z] Checked if tokens are valid: false, expires at: 1791572544539
+[debug] [2026-11-03T01:25:10.501Z] > refreshing access token with scopes: []
+[debug] [2026-11-03T01:25:10.503Z] >>> [apiv2][query] POST https://www.googleapis.com/oauth2/v3/token [none]
+[debug] [2026-11-03T01:25:10.503Z] >>> [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-03T01:25:10.511Z] [Firebase Plugin] VSCode notification server listening on port 40002
+[info] [Firebase Plugin] Starting SQL Connect toolkit (version 3.4.16) on port 50001
+[info] i  dataconnect: downloading dataconnect-emulator-3.4.16.exe... {"metadata":{"emulator":{"name":"dataconnect"},"message":"downloading dataconnect-emulator-3.4.16.exe..."}}
+[debug] [2026-11-03T01:25:10.957Z] >>> [apiv2][query] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.16 
+[debug] [2026-11-03T01:25:11.230Z] <<< [apiv2][status] POST https://www.googleapis.com/oauth2/v3/token 200
+[debug] [2026-11-03T01:25:11.230Z] <<< [apiv2][body] POST https://www.googleapis.com/oauth2/v3/token [omitted]
+[debug] [2026-11-03T01:25:11.250Z] [Firebase Plugin] User found:  ampliemarketing.mkt@gmail.com
+[info] [Firebase Plugin] (Core:Project) New user detected, fetching projects
+[debug] [2026-11-03T01:25:11.252Z] Checked if tokens are valid: true, expires at: 1793672710230
+[debug] [2026-11-03T01:25:11.252Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects pageSize=1000
+[debug] [2026-11-03T01:25:11.684Z] <<< [apiv2][status] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.16 200
+[debug] [2026-11-03T01:25:11.685Z] <<< [apiv2][body] GET https://storage.googleapis.com/firemat-preview-drop/emulator/dataconnect-emulator-windows-amd64-v3.4.16 [stream]
+[debug] [2026-11-03T01:25:12.016Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects 200
+[debug] [2026-11-03T01:25:12.016Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects [omitted]
+[debug] [2026-11-03T01:25:14.553Z] 'fdc build' failed with error: Unable to build your SQL Connect schema and connectors (exit code 1): E1102 22:25:14.543566   31328 cmd.go:43] Error loading data connect config: could not find dataconnect.yaml in `c:\Users\Wesley DEV\Documents\GitHub\Agrominds\dataconnect`
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"'fdc build' failed with error: Unable to build your SQL Connect schema and connectors (exit code 1): E1102 22:25:14.543566   31328 cmd.go:43] Error loading data connect config: could not find dataconnect.yaml in `c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect`\n"}}
+[debug] [2026-11-03T01:25:14.554Z] Ignoring unsupported arg: auto_download {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: auto_download"}}
+[debug] [2026-11-03T01:25:14.554Z] Ignoring unsupported arg: port {"metadata":{"emulator":{"name":"dataconnect"},"message":"Ignoring unsupported arg: port"}}
+[debug] [2026-11-03T01:25:14.554Z] Starting SQL Connect Emulator with command {"binary":"C:\\Users\\Wesley DEV\\.cache\\firebase\\emulators\\dataconnect-emulator-3.4.16.exe","args":["--logtostderr","-v=2","dev","--listen=localhost:50001","--config_dir=c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect","--enable_output_schema_extensions=true","--enable_output_generated_sdk=true"],"optionalArgs":["listen","config_dir","enable_output_schema_extensions","enable_output_generated_sdk"],"joinArgs":true,"shell":false,"port":9399} {"metadata":{"emulator":{"name":"dataconnect"},"message":"Starting SQL Connect Emulator with command {\"binary\":\"C:\\\\Users\\\\Wesley DEV\\\\.cache\\\\firebase\\\\emulators\\\\dataconnect-emulator-3.4.16.exe\",\"args\":[\"--logtostderr\",\"-v=2\",\"dev\",\"--listen=localhost:50001\",\"--config_dir=c:\\\\Users\\\\Wesley DEV\\\\Documents\\\\GitHub\\\\Agrominds\\\\dataconnect\",\"--enable_output_schema_extensions=true\",\"--enable_output_generated_sdk=true\"],\"optionalArgs\":[\"listen\",\"config_dir\",\"enable_output_schema_extensions\",\"enable_output_generated_sdk\"],\"joinArgs\":true,\"shell\":false,\"port\":9399}"}}
+[info] i  dataconnect: SQL Connect Emulator logging to dataconnect-debug.log {"metadata":{"emulator":{"name":"dataconnect"},"message":"SQL Connect Emulator logging to \u001b[1mdataconnect-debug.log\u001b[22m"}}
+[debug] [2026-11-03T01:25:14.589Z] E1102 22:25:14.581081   31596 dev.go:80] Failed to load initial config from "c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect": could not find dataconnect.yaml in `c:\Users\Wesley DEV\Documents\GitHub\Agrominds\dataconnect`
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1102 22:25:14.581081   31596 dev.go:80] Failed to load initial config from \"c:\\\\Users\\\\Wesley DEV\\\\Documents\\\\GitHub\\\\Agrominds\\\\dataconnect\": could not find dataconnect.yaml in `c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect`\n"}}
+[debug] [2026-11-03T01:25:14.590Z] E1102 22:25:14.589235   31596 watch.go:116] watchAllDir unable to walk dir `c:\Users\Wesley DEV\Documents\GitHub\Agrominds\dataconnect`: GetFileAttributesEx c:\Users\Wesley DEV\Documents\GitHub\Agrominds\dataconnect: O sistema não pode encontrar o arquivo especificado.
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"E1102 22:25:14.589235   31596 watch.go:116] watchAllDir unable to walk dir `c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect`: GetFileAttributesEx c:\\Users\\Wesley DEV\\Documents\\GitHub\\Agrominds\\dataconnect: O sistema não pode encontrar o arquivo especificado.\n"}}
+[debug] [2026-11-03T01:25:14.601Z] I1102 22:25:14.601272   31596 dev.go:101] Listening on address (HTTP + gRPC): 127.0.0.1:50001
+ {"metadata":{"emulator":{"name":"dataconnect"},"message":"I1102 22:25:14.601272   31596 dev.go:101] Listening on address (HTTP + gRPC): 127.0.0.1:50001\n"}}
+[error] [Firebase Plugin] error:  {}
