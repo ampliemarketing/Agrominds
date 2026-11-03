@@ -1,0 +1,6 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    { "name": "site", "runtimeExecutable": "npx", "runtimeArgs": ["--yes", "serve", "public", "-l", "5055"], "port": 5055 }
+  ]
+}
