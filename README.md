@@ -1,6 +1,6 @@
-# AgroMinds Educação — Aulão Doenças da Soja
+# AgroMinds Educação — Aulão Plantas Daninhas
 
-Landing page do aulão **"Doenças da Soja: Estratégias de Manejo e Eficiência dos Fungicidas"**, da AgroMinds Educação.
+Landing page do aulão **"Plantas Daninhas: Estratégias de Manejo e Eficiência dos Herbicidas"**, da AgroMinds Educação.
 
 Site estático (HTML + CSS), sem etapa de build. Tudo o que é publicado fica em `public/`.
 
@@ -13,17 +13,17 @@ public/
     especialistas/      # fotos dos especialistas (proporção 4:5)
     logo-a.png, favicon.svg
   videos/
-    IMG_7982.MP4        # vídeo de apresentação reproduzido no player próprio da plataforma
+    apresentacao.mp4    # vídeo de apresentação reproduzido no player próprio da plataforma
 ```
 
 ## Ajustes rápidos
 
 No final de `public/index.html`, no bloco `AJUSTES`:
 
-- `OFERTA_FIM` — data/hora em que termina o lote promocional (contagem regressiva).
+- `CHECKOUT`, `PRECO`, `INICIO` — link da Eduzz, valor exibido e data/hora do aulão.
 - `WHATSAPP` — número do botão flutuante (só números, com 55 e DDD).
 
-O link de checkout (`https://chk.eduzz.com/8WPNKNEE0P`) aparece nos botões de inscrição do `index.html`.
+Para publicar: push na `master` e Restart do container `agrominds-site-1` no Portainer.
 
 ## Rodar localmente
 
