@@ -74,8 +74,8 @@
         </div>
 
         <div class="lg:col-start-2 lg:row-start-1 lg:row-span-2 lg:self-center">
-          <!-- VÍDEO DE APRESENTAÇÃO (16:9): coloque o arquivo em videos/apresentacao.mp4 -->
-          <div id="video-box" class="relative aspect-video rounded-2xl overflow-hidden bg-black ring-1 ring-white/20 shadow-2xl shadow-black/60">
+          <!-- VÍDEO DE APRESENTAÇÃO (vertical 9:16, formato reels): arquivo em videos/apresentacao.mp4 -->
+          <div id="video-box" class="relative rounded-2xl overflow-hidden bg-black ring-1 ring-white/20 shadow-2xl shadow-black/60" style="aspect-ratio: 9 / 16; width: min(100%, 380px, calc(72vh * 9 / 16)); margin-inline: auto;">
             <video
               id="video-aula"
               class="absolute inset-0 h-full w-full object-cover"
